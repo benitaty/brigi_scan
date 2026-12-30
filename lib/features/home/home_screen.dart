@@ -33,10 +33,15 @@ class HomeScreen extends StatelessWidget {
             Text('Bonjour $nom',
                 style: Theme.of(context).textTheme.headlineMedium),
             const Spacer(),
-            FilledButton(onPressed: () {}, child: const Text('Nouveau vol')),
+            FilledButton(
+              onPressed: () => context.push('/drones'),
+              child: const Text('Nouveau vol'),
+            ),
             const SizedBox(height: 12),
             FilledButton.tonal(
-                onPressed: () {}, child: const Text('Mes vols')),
+              onPressed: () => context.push('/history'),
+              child: const Text('Mes vols'),
+            ),
           ],
         ),
       ),

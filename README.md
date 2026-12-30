@@ -1,17 +1,29 @@
-# brigi_scan
+# Brigi+ Scan
 
-A new Flutter project.
+Simulateur de drone agricole (Flutter + Supabase). Projet réalisé seule.
 
-## Getting Started
+## Installation
+1. `flutter pub get`
+2. Créer un projet Supabase, puis exécuter `supabase/migrations/001_schema.sql` et `supabase/seed.sql`
+3. Créer `config.json` à la racine (non versionné) :
+   `{"SUPABASE_URL": "...", "SUPABASE_ANON_KEY": "clé publique"}`
+4. `flutter run --dart-define-from-file=config.json`
 
-This project is a starting point for a Flutter application.
+Tester l'annonce : ajouter `--dart-define=FORCE_SHOW=true`
 
-A few resources to get you started if this is your first Flutter project:
+Si le projet Supabase est en pause : ouvrir le tableau de bord et le réactiver.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Réalisé
+- Annonce d'anniversaire animée
+- Inscription, connexion, accueil
+- Choix du drone, contrôle avant vol
+- Vol automatique et scan en 2D, atterrissage, rapport
+- Historique et file d'attente hors ligne
+- Règles d'accès RLS, rôle enseignant en lecture
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Non réalisé ou incomplet
+Scène 3D, vue caméra, Map, pilotage manuel, écran de profil, export PDF,
+suppression d'un vol, filtre enseignant par étudiant, thème mémorisé,
+tests automatisés.
+
+Les caractéristiques du Sparrow S4 sont des valeurs choisies.
