@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../data/models/annonce.dart';
+
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -41,6 +43,17 @@ class HomeScreen extends StatelessWidget {
             FilledButton.tonal(
               onPressed: () => context.push('/history'),
               child: const Text('Mes vols'),
+            ),
+            const SizedBox(height: 12),
+            TextButton.icon(
+              icon: const Icon(Icons.cake),
+              label: const Text('Revoir l’annonce'),
+              onPressed: () async {
+                final annonce = await Annonce.charger();
+                if (context.mounted) {
+                  context.push('/anniversaire', extra: annonce);
+                }
+              },
             ),
           ],
         ),
