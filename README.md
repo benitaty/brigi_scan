@@ -22,8 +22,6 @@ Si le projet Supabase est en pause : ouvrir le tableau de bord et le réactiver.
 - Règles d'accès RLS, rôle enseignant en lecture
 
 ## Non réalisé ou incomplet
-Scène 3D, vue caméra, Map, pilotage manuel, écran de profil, export PDF,
-suppression d'un vol, filtre enseignant par étudiant, thème mémorisé,
-tests automatisés.
-
-Les caractéristiques du Sparrow S4 sont des valeurs choisies.
+Scène 3D, joysticks (remplacés par des flèches), profil, export PDF,
+suppression d'un vol, filtre enseignant, thème mémorisé, tests automatisés.
+Vues Camera et Map simplifiées en 2D.
